@@ -1,0 +1,10 @@
+Metric,Result
+Model,YOLOv8n
+GPU,Tesla T4
+Average Latency (ms),20.395
+Throughput (images/sec),70.35
+Allocated GPU Memory (MB),24.36
+Reserved GPU Memory (MB),70.0
+Peak GPU Memory (MB),40.87
+mAP@0.5,0.9017
+mAP@0.5:0.95,0.6356
